@@ -1,0 +1,6 @@
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+kerr_black_hole_preview.png0*
+.DS_Store
