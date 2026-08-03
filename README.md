@@ -1,71 +1,79 @@
-<div align="center">
+# 🕳️ Interstellar Kerr Black Hole Simulation (4K WebGL)
 
-# 🌌 Kerr Black Hole Simulation
+A high-fidelity, cinematic, scientifically inspired **Kerr Black Hole simulation** running entirely in the browser using HTML5, WebGL2, Three.js, and custom GLSL raymarching shaders.
 
-**Ultra-Realistic Procedural Black Hole Simulation in Blender**
+Inspired by General Relativity and Kip Thorne's astrophysics visual calculations for *Interstellar*, this engine renders real-time gravitational light bending, accretion disk plasma with differential Keplerian rotation, razor-sharp photon rings, relativistic Doppler beaming, and cinematic film post-processing.
 
-[![Blender](https://img.shields.io/badge/Blender-4.x%20%7C%205.x-orange.svg?style=for-the-badge&logo=blender)](https://www.blender.org/)
-[![Cycles](https://img.shields.io/badge/Engine-Cycles-blue.svg?style=for-the-badge)](https://www.blender.org/)
-[![Geometry Nodes](https://img.shields.io/badge/Procedural-Geometry%20Nodes-green.svg?style=for-the-badge)](https://docs.blender.org/)
-[![License](https://img.shields.io/badge/License-MIT-purple.svg?style=for-the-badge)](LICENSE)
-
-<br/>
-
-![Kerr Black Hole Simulation Preview](kerr_black_hole_preview.png)
-
-<p align="center">
-  <i>Inspired by Interstellar (2014) and NASA astrophysics visualizations.</i>
-</p>
-
-</div>
+![Black Hole Simulation](https://raw.githubusercontent.com/MdKasif0/black-hole/main/preview.png)
 
 ---
 
-## ⚡ Overview
+## ✨ Features
 
-A non-destructive, scientifically inspired 3D simulation of a rotating **Kerr Black Hole** built procedurally in Blender using Geometry Nodes, Cycles shaders, and Python automation.
-
-### 🌟 Key Highlights
-
-* 🕳️ **Pure Void Event Horizon** — Absolute zero-reflection photon absorber.
-* 💫 **Razor-Sharp Photon Ring** — Ultra-thin emission sphere with cyan edge halo.
-* 🔥 **Accretion Disk & Turbulence** — Differential Keplerian rotation ($\omega \propto r^{-1.5}$) with multi-stage thermal gradient (*White-Hot $\rightarrow$ Golden Amber $\rightarrow$ Crimson Red*).
-* 🪐 **Gravitational Lensing** — Relativistic Einstein ring distortion warping light around the event horizon.
-* ✨ **Plasma Particle System** — 250,000+ procedural point instances with orbital drift.
+- **GLSL Geodesic Raymarching Shader**: Real-time General Relativity approximation computing curved light trajectories around the event horizon.
+- **Top & Bottom Halo Arch Lensing**: Light from the far side of the accretion disk is bent over the top and under the bottom of the black hole, reproducing the iconic Gargantua halo arches.
+- **Accretion Disk Plasma & Striae**: Multi-octave 3D simplex noise with fine concentric ring threads and Keplerian differential rotation ($v \propto r^{-0.5}$).
+- **Strong Relativistic Doppler Beaming**: Relativistic velocity boost ($\delta^{3.4}$) brightens the approaching side of the disk while dimming and red-shifting the receding side.
+- **Razor-Thin Photon Ring**: High-intensity sharp white circle at $1.5 R_s$ with high-frequency micro-flicker.
+- **40-Second IMAX Camera Choreography**: Eased Catmull-Rom spline path (Reveal $\rightarrow$ Approach $\rightarrow$ Below Disk Orbit $\rightarrow$ Behind Hole Galaxy Warp $\rightarrow$ Hero Frame) looping seamlessly.
+- **Cinematic Film Pipeline**: ACES Filmic Tone Mapping, selective warm bloom, subtle film grain, optical chromatic aberration, soft vignette, and dynamic auto-exposure.
+- **Translucent Glassmorphic UI**: Floating control panel with sliders (Radius, Speed, Lensing, Exposure, Bloom) and auto-hide timer (fades out after 3s of idle mouse).
+- **Procedural Deep Space Web Audio**: Synthesized space drone, low-frequency sub-bass rumble, and plasma resonances generated via Web Audio API.
 
 ---
 
-## 🛠️ Quick Start
+## 🛠️ Tech Stack
 
-### 1. Build Scene from Python Source
+- **Core**: HTML5, CSS3, ES6 JavaScript
+- **Graphics Engine**: [Three.js](https://threejs.org/) (WebGL2 Renderer)
+- **Shaders**: GLSL (Raymarching, Geodesic Integration, FBM Noise)
+- **Audio Engine**: Web Audio API
+- **Build System**: [Vite](https://vitejs.dev/)
+
+---
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- Node.js (v18+)
+- npm or yarn
+
+### Installation & Running Locally
+
 ```bash
-blender --background --python build_kerr_black_hole.py
+# Clone the repository
+git clone https://github.com/MdKasif0/black-hole.git
+cd black-hole
+
+# Install dependencies
+npm install
+
+# Start local dev server
+npm run dev
 ```
 
-### 2. Launch Interactive 3D View in Blender
-```bash
-blender kerr_black_hole_simulation.blend
-```
-> Press **`Spacebar`** to play procedural animation. Press **`Shift + Z`** for Cycles rendered view.
+Open your browser at `http://localhost:5173`.
 
-### 3. Render MP4 Video Animation
+### Production Build
+
 ```bash
-blender "kerr_black_hole_simulation.blend" --background --python render_simulation_video.py -a
+npm run build
 ```
 
 ---
 
-## 📁 Key Deliverables
+## 🎮 Controls
 
-| File | Description |
-| :--- | :--- |
-| 🎬 **`kerr_black_hole_simulation.mp4`** | Rendered HD animation video (H.264 / 30 FPS). |
-| 🎨 **`kerr_black_hole_simulation.blend`** | Main interactive 3D Blender project file. |
-| 📜 **`build_kerr_black_hole.py`** | Procedural Python generator script. |
-| 🖼️ **`kerr_black_hole_preview.png`** | High-resolution Cycles rendered preview image. |
+- **Black Hole Radius**: Change Schwarzschild radius ($R_s = 2, 3, 5, 8$).
+- **Disk Speed**: Adjust accretion disk rotation rate.
+- **Lensing Strength**: Scale gravitational light bending curvature.
+- **Exposure / Bloom**: Fine-tune film brightness and plasma glow.
+- **Camera Mode**: Toggle between 40s Automatic IMAX Track and Manual `OrbitControls`.
+- **UI Toggle**: Press `H` or click the eye icon to show/hide UI.
 
 ---
 
-<div align="center">
-  <sub>Built with Blender Geometry Nodes & Cycles • Licensed under MIT</sub>
-</div>
+## 📜 License
+
+MIT License. Created for high-fidelity 4K space visualizations.
