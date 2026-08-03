@@ -1,7 +1,9 @@
 <div align="center">
   <h1>Gargantua — Interstellar Relativistic Black Hole Simulation</h1>
   <p><strong>An ultra-realistic, real-time WebGL cinematic visualization of a rotating Kerr black hole with a volumetric accretion disk.</strong></p>
+  <h3>🌐 <a href="https://black-hole-web.netlify.app/" target="_blank">Experience Live Interactive 60 FPS Demo</a> 🌐</h3>
   <p>
+    <a href="https://black-hole-web.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Live%20Demo-Netlify-00AD9F?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo on Netlify" /></a>
     <img src="https://img.shields.io/badge/Three.js-WebGL2-black?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
     <img src="https://img.shields.io/badge/GLSL-Raymarching-blue?style=for-the-badge&logo=opengl&logoColor=white" alt="GLSL Raymarching" />
     <img src="https://img.shields.io/badge/Vite-5.x-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
@@ -9,7 +11,9 @@
     <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License" />
   </p>
   <br />
-  <img src="screenshot.png" alt="Gargantua — Interstellar Real-Time WebGL Black Hole Simulation" width="100%" style="border-radius: 8px;" />
+  <a href="https://black-hole-web.netlify.app/" target="_blank">
+    <img src="screenshot.png" alt="Gargantua — Interstellar Real-Time WebGL Black Hole Simulation" width="100%" style="border-radius: 8px;" />
+  </a>
 </div>
 
 ---
