@@ -8,6 +8,8 @@
     <img src="https://img.shields.io/badge/FPS-Locked%2060-success?style=for-the-badge" alt="60 FPS" />
     <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License" />
   </p>
+  <br />
+  <img src="screenshot.png" alt="Gargantua — Interstellar Real-Time WebGL Black Hole Simulation" width="100%" style="border-radius: 8px;" />
 </div>
 
 ---
