@@ -103,7 +103,13 @@ npm install
 npm run dev
 ```
 
-Open **`http://localhost:5173/`** in your modern WebGL-enabled browser.  
+Open **`http://localhost:5173/`** in your modern WebGL-enabled browser.
+
+### Interactive 360° Camera Navigation
+* **360° Orbital Rotation:** **Left-Click & Drag** (or **Touch & Swipe** on mobile) anywhere on the viewport to orbit smoothly around Gargantua in 360 degrees horizontally and vertically over the poles.
+* **Cinematic Zoom:** Use your **Mouse Scroll Wheel** (or two-finger trackpad pinch) to smoothly zoom closer to the photon ring or pan out into panoramic deep space.
+* **Inertia Dampening:** Release the mouse during a drag to let the IMAX camera glide cleanly to a stop with natural kinetic momentum.
+
 > **Tip for Screen Capture:** Press `F11` (or `Cmd + Ctrl + F` on macOS) to enter Full Screen mode. Leave your mouse motionless for 1.5 seconds to autohide the cursor for pristine 60 FPS recording.
 
 ### 3. Production Build
